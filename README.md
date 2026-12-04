@@ -11,6 +11,8 @@ This repository supports three primary Knowledge Tracing models:
 2. **Code-DKT (`code-dkt`)**: An extension of DKT that incorporates code path embeddings (`embedded_code.parquet`) using an attention mechanism to capture the semantic meaning of student submissions.
 3. **QLC-DKT (`qlc-dkt`)**: The most advanced model, combining Code-DKT features with granular Question-Level Content (QLC) metadata such as hint usage, skip actions, and interaction duration.
 
+Note: QLC-DKT is the proposed model (because it is an extention of Code-DKT, I refer to it in my thesis as QLC-CDKT)
+
 ---
 
 ## 📁 Repository Structure
